@@ -1,0 +1,27 @@
+# Real inventory
+inventory.ini
+
+# Private keys
+*.pem
+*.key
+ansible_ed25519
+ansible_ed25519.pub
+id_rsa
+id_rsa.pub
+
+# AWS credentials and environment files
+.aws/
+.env
+
+# Ansible secret and temporary files
+.vault_pass
+vault-password.txt
+*.retry
+
+# Backup files
+*.backup
+*.bak
+
+# Editor files
+.vscode/
+.idea/

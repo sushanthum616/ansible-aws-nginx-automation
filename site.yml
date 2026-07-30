@@ -1,0 +1,7 @@
+---
+- name: Configure AWS web servers
+  hosts: webservers
+  become: true
+
+  roles:
+    - webserver

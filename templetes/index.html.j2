@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ web_title }}</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 80px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .server-card {
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="server-card">
+        <h1>{{ web_title }}</h1>
+        <p>{{ web_message }}</p>
+
+        <h2>Server Information</h2>
+        <p><strong>Hostname:</strong> {{ ansible_hostname }}</p>
+        <p><strong>Operating System:</strong> {{ ansible_distribution }}</p>
+        <p><strong>IP Address:</strong> {{ ansible_default_ipv4.address }}</p>
+    </div>
+</body>
+</html>

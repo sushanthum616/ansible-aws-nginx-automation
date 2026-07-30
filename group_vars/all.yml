@@ -1,0 +1,7 @@
+---
+web_title: "Sushant's Ansible AWS Project"
+web_message: "Version 2 was automatically deployed with Ansible."
+
+web_packages:
+  - nginx
+  - curl
