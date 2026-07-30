@@ -135,4 +135,4 @@ Through this project, I learned how Ansible uses inventories, modules, playbooks
 
 ### Deployed Website
 
-![Website](screenshots/08-webserver1.png)
+![Website](screenshots/08-webserver-1.png)
