@@ -127,12 +127,12 @@ Through this project, I learned how Ansible uses inventories, modules, playbooks
 
 ### Playbook Execution
 
-![Playbook Run](screenshots/03-playbook-run.png)
+![Playbook Run](screenshots/05-first-playbook-run.png)
 
-### Idempotency Test
+### Role structure
 
-![Idempotency](screenshots/04-idempotency.png)
+![role structure](screenshots/07-role-structure.png)
 
 ### Deployed Website
 
-![Website](screenshots/06-webpage.png)
+![Website](screenshots/08-webserver1.png)
