@@ -118,3 +118,21 @@ The second run should report little or no change because the required configurat
 ## What I Learned
 
 Through this project, I learned how Ansible uses inventories, modules, playbooks, variables, templates, handlers, and roles to configure multiple Linux servers automatically.
+
+## Project Screenshots
+
+### Ansible Ping Test
+
+![Ansible Ping](screenshots/04-ansible-ping.png)
+
+### Playbook Execution
+
+![Playbook Run](screenshots/03-playbook-run.png)
+
+### Idempotency Test
+
+![Idempotency](screenshots/04-idempotency.png)
+
+### Deployed Website
+
+![Website](screenshots/06-webpage.png)
